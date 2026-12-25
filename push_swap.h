@@ -6,7 +6,7 @@
 /*   By: hasrar <hasrar@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/20 21:29:24 by hasrar            #+#    #+#             */
-/*   Updated: 2026/12/24 20:32:58 by hasrar           ###   ########.fr       */
+/*   Updated: 2026/12/25 19:32:33 by hasrar           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -26,7 +26,9 @@ typedef struct s_node
 void	print(t_node *a, t_node *b);
 
 //		MOVES
+void	ss(t_node **stack_a, t_node **stack_b);
 void	sa(t_node **stack_a);
+void	sb(t_node **list);
 
 //		STACK.c
 t_node	*create(int n);
