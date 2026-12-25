@@ -6,7 +6,7 @@
 /*   By: hasrar <hasrar@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/20 21:42:48 by hasrar            #+#    #+#             */
-/*   Updated: 2026/12/22 22:09:18 by hasrar           ###   ########.fr       */
+/*   Updated: 2026/12/24 20:49:43 by hasrar           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,5 +14,16 @@
 
 int	main(void)
 {
+	t_node	*head;
+	t_node	*b;
 
+	b = NULL;
+	head = NULL;
+
+	add_back(&head,create(2));
+	add_back(&head,create(1));
+	add_back(&head,create(3));
+	print(head, b);
+	sa(&head);
+	print(head, b);
 }
