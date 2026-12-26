@@ -6,7 +6,7 @@
 /*   By: hasrar <hasrar@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/25 20:37:31 by hasrar            #+#    #+#             */
-/*   Updated: 2026/12/25 21:25:37 by hasrar           ###   ########.fr       */
+/*   Updated: 2026/12/26 20:46:40 by hasrar           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,6 +22,7 @@ void	pb(t_node **stack_a, t_node **stack_b)
 	*stack_a = tmp->next;
 	tmp->next = *stack_b;
 	*stack_b = tmp;
+	
 }
 
 void	pa(t_node **stack_a, t_node **stack_b)
