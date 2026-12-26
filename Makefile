@@ -10,10 +10,10 @@ OBJS = $(SRCS:.c=.o)
 all: $(NAME)
 
 $(NAME): $(OBJS)
-
+	$(CC) $(CFLAGS) $(OBJS) -o $@
 
 %.o:%.c push_swap.h
-	$(CC) $(CFLAGS) -o $@
+	$(CC) $(CFLAGS) -c $<
 
 clean:
 	rm -f $(OBJS)
