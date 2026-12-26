@@ -6,7 +6,7 @@
 /*   By: hasrar <hasrar@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/25 21:35:56 by hasrar            #+#    #+#             */
-/*   Updated: 2026/12/26 14:46:20 by hasrar           ###   ########.fr       */
+/*   Updated: 2026/12/26 15:20:28 by hasrar           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,9 +22,8 @@ void	ra(t_node **stack_a)
 	while (tmp->next)
 		tmp = tmp->next;
 	tmp->next = *stack_a;
-	(*stack_a) = (*stack_a)->next;
-	(*stack_a)->next = NULL;
-	*stack_a = tmp;
+	*stack_a = (*stack_a)->next;
+	tmp->next->next = NULL;
 }
 
 // void	rb(t_node **stack_b)
