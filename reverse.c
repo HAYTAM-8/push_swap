@@ -6,7 +6,7 @@
 /*   By: hasrar <hasrar@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/25 21:35:56 by hasrar            #+#    #+#             */
-/*   Updated: 2026/12/26 15:20:28 by hasrar           ###   ########.fr       */
+/*   Updated: 2026/12/26 15:27:23 by hasrar           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -26,7 +26,22 @@ void	ra(t_node **stack_a)
 	tmp->next->next = NULL;
 }
 
-// void	rb(t_node **stack_b)
-// {
+void	rb(t_node **stack_b)
+{
+	t_node	*tmp;
 
-// }
+	if (!(*stack_b) || !((*stack_b)->next))
+		return ;
+	tmp = *stack_b;
+	while (tmp->next)
+		tmp = tmp->next;
+	tmp->next = *stack_b;
+	*stack_b = (*stack_b)->next;
+	tmp->next->next = NULL;
+}
+
+void	rr(t_node **stack_a, t_node **stack_b)
+{
+	ra(stack_a);
+	rb(stack_b);
+}
