@@ -6,7 +6,7 @@
 /*   By: hasrar <hasrar@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/20 21:42:48 by hasrar            #+#    #+#             */
-/*   Updated: 2026/12/25 21:22:08 by hasrar           ###   ########.fr       */
+/*   Updated: 2026/12/26 15:01:27 by hasrar           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -26,7 +26,9 @@ int	main(void)
 	add_back(&b,create(6));
 
 	print(head, b);
-	pa(&b, &head);
+	ra(&head);
+	sa(&head);
+	ra(&head);
 	print(head, b);
 
 }
