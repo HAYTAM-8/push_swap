@@ -6,7 +6,7 @@
 /*   By: hasrar <hasrar@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/20 23:13:03 by hasrar            #+#    #+#             */
-/*   Updated: 2026/12/27 13:47:39 by hasrar           ###   ########.fr       */
+/*   Updated: 2026/12/27 13:50:05 by hasrar           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -43,7 +43,7 @@ void	print(t_node *a, t_node *b)
 	while (a)
 	{
 		putnbr_fd(a->value, 2);
-		write(2, " ", 2);
+		write(2, " ", 1);
 		a = a->next;
 	}
 	write(2, "\n", 1);
@@ -51,8 +51,8 @@ void	print(t_node *a, t_node *b)
 	while (b)
 	{
 		putnbr_fd(b->value, 2);
-		write(2, " ", 2);
+		write(2, " ", 1);
 		b = b->next;
 	}
-	write(2, "\n", 2);
+	write(2, "\n", 1);
 }
