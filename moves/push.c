@@ -6,7 +6,7 @@
 /*   By: hasrar <hasrar@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/25 20:37:31 by hasrar            #+#    #+#             */
-/*   Updated: 2026/12/27 12:42:08 by hasrar           ###   ########.fr       */
+/*   Updated: 2026/12/27 12:55:33 by hasrar           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -27,11 +27,11 @@ void	push(t_node *from, t_node *to)
 void	pb(t_node *stack_a, t_node *stack_b)
 {
 	push(stack_a, stack_b);
-
+	putstr_fd("pb\n", 1);
 }
 
 void	pa(t_node *stack_a, t_node *stack_b)
 {
 	push(stack_b, stack_a);
-
+	putstr_fd("pa\n", 1);
 }
