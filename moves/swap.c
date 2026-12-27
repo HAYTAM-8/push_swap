@@ -6,7 +6,7 @@
 /*   By: hasrar <hasrar@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/24 20:31:02 by hasrar            #+#    #+#             */
-/*   Updated: 2026/12/27 13:21:45 by hasrar           ###   ########.fr       */
+/*   Updated: 2026/12/27 13:41:30 by hasrar           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,10 +16,10 @@ static void	swap(t_node **list)
 {
 	t_node	*tmp;
 
-	if (!list || !((*list)->next))
+	if (!(*list) || !((*list)->next))
 		return ;
-	tmp = list;
-	list = (*list)->next;
+	tmp = *list;
+	*list = (*list)->next;
 	tmp->next = (*list)->next;
 	(*list)->next = tmp;
 }
