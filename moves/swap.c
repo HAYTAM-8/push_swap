@@ -6,36 +6,36 @@
 /*   By: hasrar <hasrar@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/24 20:31:02 by hasrar            #+#    #+#             */
-/*   Updated: 2026/12/27 13:05:27 by hasrar           ###   ########.fr       */
+/*   Updated: 2026/12/27 13:21:45 by hasrar           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "../push_swap.h"
 
-static void	swap(t_node *list)
+static void	swap(t_node **list)
 {
 	t_node	*tmp;
 
-	if (!list || !list->next)
+	if (!list || !((*list)->next))
 		return ;
 	tmp = list;
-	list = list->next;
-	tmp->next = list->next;
-	list->next = tmp;
+	list = (*list)->next;
+	tmp->next = (*list)->next;
+	(*list)->next = tmp;
 }
 
-void	sa(t_node *stack_a)
+void	sa(t_node **stack_a)
 {
 	swap(stack_a);
 	putstr_fd("sa\n", 1);
 }
-void	sb(t_node *stack_b)
+void	sb(t_node **stack_b)
 {
 	swap(stack_b);
 	putstr_fd("sb\n", 1);
 }
 
-void	ss(t_node *stack_a, t_node *stack_b)
+void	ss(t_node **stack_a, t_node **stack_b)
 {
 	swap(stack_a);
 	swap(stack_b);
