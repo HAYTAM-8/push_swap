@@ -1,38 +1,43 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   push.c                                             :+:      :+:    :+:   */
+/*   swap.c                                             :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
 /*   By: hasrar <hasrar@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/12/25 20:37:31 by hasrar            #+#    #+#             */
-/*   Updated: 2026/12/26 20:46:40 by hasrar           ###   ########.fr       */
+/*   Created: 2026/12/24 20:31:02 by hasrar            #+#    #+#             */
+/*   Updated: 2026/12/27 12:43:32 by hasrar           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "push_swap.h"
+#include "../push_swap.h"
 
-void	pb(t_node **stack_a, t_node **stack_b)
+static void	swap(t_node **list)
 {
 	t_node	*tmp;
 
-	if (!(*stack_a))
+	if (!(*list) || !((*list)->next))
 		return ;
-	tmp = *stack_a;
-	*stack_a = tmp->next;
-	tmp->next = *stack_b;
-	*stack_b = tmp;
-	
+	tmp = *list;
+	*list = (*list)->next;
+	tmp->next = (*list)->next;
+	(*list)->next = tmp;
 }
 
-void	pa(t_node **stack_a, t_node **stack_b)
+void	sa(t_node **stack_a)
 {
-	t_node	*tmp;
+	swap(stack_a);
+	printf("sa\n");
+}
+void	sb(t_node **stack_b)
+{
+	swap(stack_b);
+	printf("sb\n");
+}
 
-	if (!(*stack_b))
-		return ;
-	tmp = *stack_b;
-	*stack_b = tmp->next;
-	tmp->next = *stack_a;
-	*stack_a = tmp;
+void	ss(t_node **stack_a, t_node **stack_b)
+{
+	swap(stack_a);
+	swap(stack_b);
+	printf("ss\n");
 }

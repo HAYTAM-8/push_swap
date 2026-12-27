@@ -6,11 +6,11 @@
 /*   By: hasrar <hasrar@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/20 23:08:55 by hasrar            #+#    #+#             */
-/*   Updated: 2026/12/22 22:08:48 by hasrar           ###   ########.fr       */
+/*   Updated: 2026/12/27 12:44:39 by hasrar           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "push_swap.h"
+#include "../push_swap.h"
 
 t_node	*create(int n)
 {

@@ -6,7 +6,7 @@
 /*   By: hasrar <hasrar@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/20 21:29:24 by hasrar            #+#    #+#             */
-/*   Updated: 2026/12/26 20:53:42 by hasrar           ###   ########.fr       */
+/*   Updated: 2026/12/27 12:42:46 by hasrar           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -26,6 +26,8 @@ typedef struct s_node
 
 //		test
 void	print(t_node *a, t_node *b);
+void	putstr_fd(char *str, int fd);
+void	putnbr_fd(long n, int fd);
 
 //		MOVES
 
@@ -35,8 +37,8 @@ void	sa(t_node **stack_a);
 void	sb(t_node **stack_b);
 
 	//	push
-void	pb(t_node **stack_a, t_node **stack_b);
-void	pa(t_node **stack_a, t_node **stack_b);
+void	pb(t_node *stack_a, t_node *stack_b);
+void	pa(t_node *stack_a, t_node *stack_b);
 
 	//	rotate
 void	ra(t_node **stack_a);
