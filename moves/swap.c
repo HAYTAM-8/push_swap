@@ -6,7 +6,7 @@
 /*   By: hasrar <hasrar@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/24 20:31:02 by hasrar            #+#    #+#             */
-/*   Updated: 2026/12/27 13:41:30 by hasrar           ###   ########.fr       */
+/*   Updated: 2026/12/27 13:46:47 by hasrar           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -29,6 +29,7 @@ void	sa(t_node **stack_a)
 	swap(stack_a);
 	putstr_fd("sa\n", 1);
 }
+
 void	sb(t_node **stack_b)
 {
 	swap(stack_b);
