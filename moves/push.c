@@ -6,7 +6,7 @@
 /*   By: hasrar <hasrar@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/25 20:37:31 by hasrar            #+#    #+#             */
-/*   Updated: 2026/12/27 13:20:54 by hasrar           ###   ########.fr       */
+/*   Updated: 2026/12/27 13:43:37 by hasrar           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,10 +18,10 @@ void	push(t_node **from, t_node **to)
 
 	if (!from)
 		return ;
-	tmp = from;
-	from = tmp->next;
-	tmp->next = to;
-	to = tmp;
+	tmp = *from;
+	*from = tmp->next;
+	tmp->next = *to;
+	*to = tmp;
 }
 
 void	pb(t_node **stack_a, t_node **stack_b)

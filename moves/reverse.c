@@ -6,7 +6,7 @@
 /*   By: hasrar <hasrar@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/26 17:04:52 by hasrar            #+#    #+#             */
-/*   Updated: 2026/12/27 13:14:14 by hasrar           ###   ########.fr       */
+/*   Updated: 2026/12/27 13:43:22 by hasrar           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,9 +16,9 @@ void	reverse(t_node **list)
 {
 	t_node	*tmp;
 
-	if (!(list) || !((*list)->next))
+	if (!(*list) || !((*list)->next))
 		return ;
-	tmp = list;
+	tmp = *list;
 	while (tmp->next->next)
 		tmp = tmp->next;
 	tmp->next->next = (*list);

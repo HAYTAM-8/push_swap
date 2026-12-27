@@ -6,7 +6,7 @@
 /*   By: hasrar <hasrar@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/25 21:35:56 by hasrar            #+#    #+#             */
-/*   Updated: 2026/12/27 13:17:28 by hasrar           ###   ########.fr       */
+/*   Updated: 2026/12/27 13:43:10 by hasrar           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,9 +16,9 @@ void	rotate(t_node **list)
 {
 	t_node	*tmp;
 
-	if (!list || !((*list)->next))
+	if (!(*list) || !((*list)->next))
 		return ;
-	tmp = list;
+	tmp = *list;
 	while (tmp->next)
 		tmp = tmp->next;
 	tmp->next = *list;
