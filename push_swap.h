@@ -6,7 +6,7 @@
 /*   By: hasrar <hasrar@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/20 21:29:24 by hasrar            #+#    #+#             */
-/*   Updated: 2026/12/27 13:03:04 by hasrar           ###   ########.fr       */
+/*   Updated: 2026/12/27 13:16:09 by hasrar           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -32,23 +32,23 @@ void	putnbr_fd(long n, int fd);
 //		MOVES
 
 	//	swap
-void	ss(t_node *stack_a, t_node *stack_b);
-void	sa(t_node *stack_a);
-void	sb(t_node *stack_b);
+void	ss(t_node **stack_a, t_node **stack_b);
+void	sa(t_node **stack_a);
+void	sb(t_node **stack_b);
 
 	//	push
-void	pb(t_node *stack_a, t_node *stack_b);
-void	pa(t_node *stack_a, t_node *stack_b);
+void	pb(t_node **stack_a, t_node **stack_b);
+void	pa(t_node **stack_a, t_node **stack_b);
 
 	//	rotate
-void	ra(t_node *stack_a);
-void	rb(t_node *stack_b);
-void	rr(t_node *stack_a, t_node *stack_b);
+void	ra(t_node **stack_a);
+void	rb(t_node **stack_b);
+void	rr(t_node **stack_a, t_node **stack_b);
 
 	//	reverse
-void	rra(t_node *stack_a);
-void	rrb(t_node *stack_b);
-void	rrr(t_node *stack_a, t_node *stack_b);
+void	rra(t_node **stack_a);
+void	rrb(t_node **stack_b);
+void	rrr(t_node **stack_a, t_node **stack_b);
 
 //		STACK.c
 t_node	*create(int n);
