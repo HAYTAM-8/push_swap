@@ -6,7 +6,7 @@
 /*   By: hasrar <hasrar@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/20 23:13:03 by hasrar            #+#    #+#             */
-/*   Updated: 2026/12/27 12:40:28 by hasrar           ###   ########.fr       */
+/*   Updated: 2026/12/27 13:45:00 by hasrar           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,7 +19,7 @@ void	putstr_fd(char *str, int fd)
 	i = 0;
 	while (str[i])
 		i++;
-	write(fd, &str, i);
+	write(fd, str, i);
 }
 
 void	putnbr_fd(long n, int fd)
