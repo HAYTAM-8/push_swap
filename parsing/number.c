@@ -1,12 +1,12 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   check.c                                            :+:      :+:    :+:   */
+/*   number.c                                           :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
 /*   By: hasrar <hasrar@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/27 14:45:51 by hasrar            #+#    #+#             */
-/*   Updated: 2026/12/27 14:49:05 by hasrar           ###   ########.fr       */
+/*   Updated: 2026/12/28 20:44:52 by hasrar           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -28,4 +28,31 @@ int	check(char *str)
 		i++;
 	}
 	return (1);
+}
+
+int	ft_atoi(char *str, int *error)
+{
+	int		i;
+	int		sign;
+	long	result;
+
+	i = 0;
+	sign = 1;
+	result = 0;
+	if (str[i] == '-' || str[i] == '+')
+	{
+		if (str[i] == '-')
+			sign = -1;
+		i++;
+	}
+	while (str[i] && *error == 0)
+	{
+		result = (result * 10) + (str[i] - '0');
+		if ((result * sign) > 2147483647 || (result * sign) < -2147483648)
+			*error = 1;
+		i++;
+	}
+	if (*error == 1)
+		return (0);
+	return (result * sign);
 }

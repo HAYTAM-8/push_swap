@@ -2,7 +2,10 @@ NAME = push_swap
 CC = cc
 CFLAGS = -Wall -Wextra -Werror
 
-SRCS = main.c print.c moves/push.c moves/reverse.c moves/rotate.c stack/stack.c moves/swap.c
+SRCS = main.c print.c \
+	stack/stack.c \
+	moves/push.c moves/reverse.c moves/rotate.c  moves/swap.c \
+	parsing/number.c
 
 OBJS = $(SRCS:.c=.o)
 

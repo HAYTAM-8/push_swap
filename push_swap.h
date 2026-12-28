@@ -6,7 +6,7 @@
 /*   By: hasrar <hasrar@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/20 21:29:24 by hasrar            #+#    #+#             */
-/*   Updated: 2026/12/27 13:16:09 by hasrar           ###   ########.fr       */
+/*   Updated: 2026/12/28 20:24:30 by hasrar           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,8 +15,6 @@
 
 # include <unistd.h>
 # include <stdlib.h>
-// test only
-# include <stdio.h>
 
 typedef struct s_node
 {
@@ -28,6 +26,11 @@ typedef struct s_node
 void	print(t_node *a, t_node *b);
 void	putstr_fd(char *str, int fd);
 void	putnbr_fd(long n, int fd);
+
+//		PARSING
+	//	numbers
+int		check(char *str);
+int		ft_atoi(char *str, int *error);
 
 //		MOVES
 
