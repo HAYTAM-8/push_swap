@@ -6,7 +6,7 @@
 /*   By: hasrar <hasrar@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/20 21:29:24 by hasrar            #+#    #+#             */
-/*   Updated: 2026/12/28 22:05:55 by hasrar           ###   ########.fr       */
+/*   Updated: 2026/12/28 22:31:53 by hasrar           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -26,6 +26,10 @@ typedef struct s_node
 void	print(t_node *a, t_node *b);
 void	putstr_fd(char *str, int fd);
 void	putnbr_fd(long n, int fd);
+
+//		ERRORS
+void	exit_error(t_node **stack);
+
 
 //		PARSING
 	//	numbers

@@ -2,7 +2,7 @@ NAME = push_swap
 CC = cc
 CFLAGS = -Wall -Wextra -Werror
 
-SRCS = main.c print.c \
+SRCS = main.c print.c errors.c \
 	stack/stack.c \
 	moves/push.c moves/reverse.c moves/rotate.c  moves/swap.c \
 	parsing/number.c parsing/parse.c
