@@ -6,13 +6,13 @@
 /*   By: hasrar <hasrar@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/20 21:42:48 by hasrar            #+#    #+#             */
-/*   Updated: 2026/12/27 13:45:26 by hasrar           ###   ########.fr       */
+/*   Updated: 2026/12/28 21:29:58 by hasrar           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-int	main(void)
+int	main(int argc, char **argv)
 {
 	t_node	*head;
 	t_node	*b;
@@ -20,15 +20,8 @@ int	main(void)
 	b = NULL;
 	head = NULL;
 
-	add_back(&head,create(2));
-	add_back(&head,create(1));
-	add_back(&head,create(3));
-	add_back(&b,create(6));
-	add_back(&b,create(8));
-
+	fill(argv, &head);
 
 	print(head, b);
-	rrr(&head, &b);
-	print(head, b);
-
+	putnbr_fd(argc, 2);
 }

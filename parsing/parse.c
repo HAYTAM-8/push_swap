@@ -6,7 +6,7 @@
 /*   By: hasrar <hasrar@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/28 20:54:13 by hasrar            #+#    #+#             */
-/*   Updated: 2026/12/28 21:21:42 by hasrar           ###   ########.fr       */
+/*   Updated: 2026/12/28 21:25:57 by hasrar           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,9 +20,9 @@ int	fill(char **arg, t_node **stack_a)
 
 	i = 1;
 	error = 0;
-	while (*arg[i])
+	while (arg[i])
 	{
-		nb = ft_atoi(*arg[i], &error);
+		nb = ft_atoi(arg[i], &error);
 		if (error == 1)
 			break;
 		add_back(stack_a, create(nb));

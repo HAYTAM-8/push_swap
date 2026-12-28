@@ -6,7 +6,7 @@
 /*   By: hasrar <hasrar@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/20 21:29:24 by hasrar            #+#    #+#             */
-/*   Updated: 2026/12/28 20:24:30 by hasrar           ###   ########.fr       */
+/*   Updated: 2026/12/28 21:28:35 by hasrar           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -31,6 +31,9 @@ void	putnbr_fd(long n, int fd);
 	//	numbers
 int		check(char *str);
 int		ft_atoi(char *str, int *error);
+
+	//	parse
+int		fill(char **arg, t_node **stack_a);
 
 //		MOVES
 
