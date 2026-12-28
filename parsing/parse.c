@@ -6,13 +6,13 @@
 /*   By: hasrar <hasrar@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/28 20:54:13 by hasrar            #+#    #+#             */
-/*   Updated: 2026/12/28 21:40:33 by hasrar           ###   ########.fr       */
+/*   Updated: 2026/12/28 22:08:49 by hasrar           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "../push_swap.h"
 
-int	fill_stack(char **arg, t_node **stack_a)
+int	fill_stack(char **arg, t_node **stack)
 {
 	int	i;
 	int	nb;
@@ -25,9 +25,9 @@ int	fill_stack(char **arg, t_node **stack_a)
 		if (!is_number(arg[i]))
 			error = 1;
 		nb = ft_atoi(arg[i], &error);
-		if (error == 1)
+		if (error == 1 || is_duplicate(nb, *stack, &error))
 			break ;
-		add_back(stack_a, create(nb));
+		add_back(stack, create_node(nb));
 		i++;
 	}
 	return (error);

@@ -6,7 +6,7 @@
 /*   By: hasrar <hasrar@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/20 21:42:48 by hasrar            #+#    #+#             */
-/*   Updated: 2026/12/28 21:37:39 by hasrar           ###   ########.fr       */
+/*   Updated: 2026/12/28 21:46:39 by hasrar           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,7 +20,7 @@ int	main(int argc, char **argv)
 	a = NULL;
 	b = NULL;
 
-	fill(argv, &a);
+	fill_stack(argv, &a);
 
 	print(a, b);
 	putnbr_fd(argc, 2);
