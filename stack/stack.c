@@ -6,13 +6,13 @@
 /*   By: hasrar <hasrar@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/20 23:08:55 by hasrar            #+#    #+#             */
-/*   Updated: 2026/12/27 12:44:39 by hasrar           ###   ########.fr       */
+/*   Updated: 2026/12/28 21:38:01 by hasrar           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "../push_swap.h"
 
-t_node	*create(int n)
+t_node	*create_node(int n)
 {
 	t_node	*node;
 
@@ -45,7 +45,7 @@ void	add_back(t_node **list, t_node *node)
 	tmp->next = node;
 }
 
-int	count(t_node *list)
+int	stack_size(t_node *list)
 {
 	int	len;
 

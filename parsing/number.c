@@ -6,13 +6,13 @@
 /*   By: hasrar <hasrar@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/27 14:45:51 by hasrar            #+#    #+#             */
-/*   Updated: 2026/12/28 20:44:52 by hasrar           ###   ########.fr       */
+/*   Updated: 2026/12/28 21:36:48 by hasrar           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "../push_swap.h"
 
-int	check(char *str)
+int	is_number(char *str)
 {
 	int	i;
 

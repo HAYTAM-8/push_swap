@@ -6,7 +6,7 @@
 /*   By: hasrar <hasrar@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/20 21:29:24 by hasrar            #+#    #+#             */
-/*   Updated: 2026/12/28 21:28:35 by hasrar           ###   ########.fr       */
+/*   Updated: 2026/12/28 21:38:29 by hasrar           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -29,11 +29,11 @@ void	putnbr_fd(long n, int fd);
 
 //		PARSING
 	//	numbers
-int		check(char *str);
+int		is_number(char *str);
 int		ft_atoi(char *str, int *error);
 
 	//	parse
-int		fill(char **arg, t_node **stack_a);
+int		fill_stack(char **arg, t_node **stack_a);
 
 //		MOVES
 
@@ -57,10 +57,10 @@ void	rrb(t_node **stack_b);
 void	rrr(t_node **stack_a, t_node **stack_b);
 
 //		STACK.c
-t_node	*create(int n);
+t_node	*create_node(int n);
 void	add_front(t_node **list, t_node *node);
 void	add_back(t_node **list, t_node *node);
-int		count(t_node *list);
+int		stack_size(t_node *list);
 void	free_stack(t_node **list);
 
 #endif
