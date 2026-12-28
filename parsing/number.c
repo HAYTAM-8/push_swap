@@ -6,7 +6,7 @@
 /*   By: hasrar <hasrar@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/27 14:45:51 by hasrar            #+#    #+#             */
-/*   Updated: 2026/12/28 21:36:48 by hasrar           ###   ########.fr       */
+/*   Updated: 2026/12/28 22:04:28 by hasrar           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -55,4 +55,18 @@ int	ft_atoi(char *str, int *error)
 	if (*error == 1)
 		return (0);
 	return (result * sign);
+}
+
+int	is_duplicate(int nb, t_node *stack, int *error)
+{
+	while (stack)
+	{
+		if (stack->value == nb)
+		{
+			*error = 1;
+			break ;
+		}
+		stack = stack->next;
+	}
+	return (*error);
 }
