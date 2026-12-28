@@ -6,7 +6,7 @@
 /*   By: hasrar <hasrar@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/28 22:18:51 by hasrar            #+#    #+#             */
-/*   Updated: 2026/12/28 22:31:18 by hasrar           ###   ########.fr       */
+/*   Updated: 2026/12/28 22:34:38 by hasrar           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,6 +15,6 @@
 void	exit_error(t_node **stack)
 {
 	free_stack(stack);
-	putstr_fd("ERROR", 2);
+	putstr_fd("Error\n", 2);
 	exit(1);
 }
