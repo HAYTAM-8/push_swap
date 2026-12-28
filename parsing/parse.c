@@ -6,7 +6,7 @@
 /*   By: hasrar <hasrar@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/28 20:54:13 by hasrar            #+#    #+#             */
-/*   Updated: 2026/12/28 22:08:49 by hasrar           ###   ########.fr       */
+/*   Updated: 2026/12/28 22:42:11 by hasrar           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,6 +17,7 @@ int	fill_stack(char **arg, t_node **stack)
 	int	i;
 	int	nb;
 	int	error;
+	t_node *node;
 
 	i = 1;
 	error = 0;
@@ -27,7 +28,13 @@ int	fill_stack(char **arg, t_node **stack)
 		nb = ft_atoi(arg[i], &error);
 		if (error == 1 || is_duplicate(nb, *stack, &error))
 			break ;
-		add_back(stack, create_node(nb));
+		node = create_node(nb);
+		if (!node)
+		{
+			error = 1;
+			break ;
+		}
+		add_back(stack, node);
 		i++;
 	}
 	return (error);

@@ -6,7 +6,7 @@
 /*   By: hasrar <hasrar@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/20 21:29:24 by hasrar            #+#    #+#             */
-/*   Updated: 2026/12/28 22:31:53 by hasrar           ###   ########.fr       */
+/*   Updated: 2026/12/28 22:36:23 by hasrar           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -30,12 +30,11 @@ void	putnbr_fd(long n, int fd);
 //		ERRORS
 void	exit_error(t_node **stack);
 
-
 //		PARSING
 	//	numbers
 int		is_number(char *str);
 int		ft_atoi(char *str, int *error);
-int	is_duplicate(int nb, t_node *stack, int *error);
+int		is_duplicate(int nb, t_node *stack, int *error);
 
 	//	parse
 int		fill_stack(char **arg, t_node **stack_a);
