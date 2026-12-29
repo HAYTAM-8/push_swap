@@ -5,7 +5,7 @@ CFLAGS = -Wall -Wextra -Werror
 SRCS = main.c print.c errors.c \
 	stack/stack.c \
 	moves/push.c moves/reverse.c moves/rotate.c  moves/swap.c \
-	parsing/number.c parsing/parse.c
+	parsing/number.c parsing/parse.c parsing/split.c
 
 OBJS = $(SRCS:.c=.o)
 

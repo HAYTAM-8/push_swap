@@ -6,7 +6,7 @@
 /*   By: hasrar <hasrar@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/28 20:54:13 by hasrar            #+#    #+#             */
-/*   Updated: 2026/12/28 22:42:11 by hasrar           ###   ########.fr       */
+/*   Updated: 2026/12/29 17:58:14 by hasrar           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,10 +14,10 @@
 
 int	fill_stack(char **arg, t_node **stack)
 {
-	int	i;
-	int	nb;
-	int	error;
-	t_node *node;
+	int		i;
+	int		nb;
+	int		error;
+	t_node	*node;
 
 	i = 1;
 	error = 0;
