@@ -6,7 +6,7 @@
 /*   By: hasrar <hasrar@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/28 20:54:13 by hasrar            #+#    #+#             */
-/*   Updated: 2026/12/30 23:37:04 by hasrar           ###   ########.fr       */
+/*   Updated: 2026/12/30 23:46:45 by hasrar           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -51,12 +51,7 @@ int	parse_args(char **arg, t_node **stack_a)
 		table = split(arg[i]);
 		if (!table)
 			return (1);
-		if (!table[0])
-		{
-			free_table(table);
-			return (1);
-		}
-		if (add_numbers(table, stack_a))
+		if (!table[0] || add_numbers(table, stack_a))
 		{
 			free_table(table);
 			return (1);
