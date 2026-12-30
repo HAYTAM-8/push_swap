@@ -6,7 +6,7 @@
 /*   By: hasrar <hasrar@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/29 17:55:59 by hasrar            #+#    #+#             */
-/*   Updated: 2026/12/30 18:17:15 by hasrar           ###   ########.fr       */
+/*   Updated: 2026/12/30 19:20:34 by hasrar           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -48,6 +48,21 @@ char	*sub_str(char *str, int start, int lenght)
 	}
 	copy[i] = '\0';
 	return (copy);
+}
+
+int	str_len(char *str, int start)
+{
+	int	len;
+
+	len = 0;
+	while (str[start])
+	{
+		if (str[start] == ' ')
+			break ;
+		len++;
+		start++;
+	}
+	return (len);
 }
 
 char	**split(char *str)
