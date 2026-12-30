@@ -6,7 +6,7 @@
 /*   By: hasrar <hasrar@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/20 21:29:24 by hasrar            #+#    #+#             */
-/*   Updated: 2026/12/30 23:09:35 by hasrar           ###   ########.fr       */
+/*   Updated: 2026/12/30 23:35:07 by hasrar           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -37,13 +37,14 @@ int		ft_atoi(char *str, int *error);
 int		is_duplicate(int nb, t_node *stack, int *error);
 
 	//	parse
+int		add_numbers(char **table, t_node **stack);
 int		parse_args(char **arg, t_node **stack_a);
 
 	//	split
 int		count(char *str);
 char	*sub_str(char *str, int start, int lenght);
-void	free_split(char **table);
-char	**fill_split(char *str, char **table);
+void	free_table(char **table);
+char	**fill_table(char *str, char **table);
 char	**split(char *str);
 
 //		MOVES

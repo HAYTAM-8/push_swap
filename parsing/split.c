@@ -6,7 +6,7 @@
 /*   By: hasrar <hasrar@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/29 17:55:59 by hasrar            #+#    #+#             */
-/*   Updated: 2026/12/30 23:10:43 by hasrar           ###   ########.fr       */
+/*   Updated: 2026/12/30 23:35:03 by hasrar           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -50,7 +50,7 @@ char	*sub_str(char *str, int start, int lenght)
 	return (copy);
 }
 
-void	free_split(char **table)
+void	free_table(char **table)
 {
 	int	i;
 
@@ -63,7 +63,7 @@ void	free_split(char **table)
 	free(table);
 }
 
-char	**fill_split(char *str, char **table)
+char	**fill_table(char *str, char **table)
 {
 	int	i;
 	int	j;
@@ -97,9 +97,9 @@ char	**split(char *str)
 	table = malloc((count(str) + 1) * sizeof(char *));
 	if (!table)
 		return (NULL);
-	if (!fill_split(str, table))
+	if (!fill_table(str, table))
 	{
-		free_split(table);
+		free_table(table);
 		return (NULL);
 	}
 	return (table);
