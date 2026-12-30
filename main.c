@@ -6,7 +6,7 @@
 /*   By: hasrar <hasrar@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/20 21:42:48 by hasrar            #+#    #+#             */
-/*   Updated: 2026/12/30 17:29:38 by hasrar           ###   ########.fr       */
+/*   Updated: 2026/12/30 17:53:09 by hasrar           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,7 +22,8 @@ int	main(int argc, char **argv)
 	a = NULL;
 	b = NULL;
 
-	putnbr_fd(count_last(argv[1]), 2);
+	putnbr_fd(count(argv[1]), 2);
+	// putstr_fd(sub_str(argv[1], 0, 3), 2);
 
 	// error = fill_stack(argv, &a);
 	// if (error)
