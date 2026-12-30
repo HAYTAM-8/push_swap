@@ -6,7 +6,7 @@
 /*   By: hasrar <hasrar@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/29 17:55:59 by hasrar            #+#    #+#             */
-/*   Updated: 2026/12/30 19:20:34 by hasrar           ###   ########.fr       */
+/*   Updated: 2026/12/30 19:49:30 by hasrar           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -50,28 +50,58 @@ char	*sub_str(char *str, int start, int lenght)
 	return (copy);
 }
 
-int	str_len(char *str, int start)
+void	free_table(char **table)
 {
-	int	len;
+	int	i;
 
-	len = 0;
-	while (str[start])
+	i = 0;
+	while (table[i])
 	{
-		if (str[start] == ' ')
-			break ;
-		len++;
-		start++;
+		free(table[i]);
+		i++;
 	}
-	return (len);
+	free(table);
+}
+
+char	**fill(char *str, char **table)
+{
+	int	i;
+	int	j;
+	int	start;
+
+	i = 0;
+	j = 0;
+	while (str[i])
+	{
+		while (str[i] == ' ')
+			i++;
+		if (str[i])
+		{
+			start = i;
+			while (str[i] && str[i] != ' ')
+				i++;
+			table[j] = sub_str(str, start, i - start);
+			if (!table[j])
+				return (NULL);
+			j++;
+		}
+	}
+	table[j] = NULL;
+	return (table);
 }
 
 char	**split(char *str)
 {
-	char	**s;
+	char	**table;
+	int		i;
+	int		j;
+	int		len;
 
-	s = malloc((count(str) + 1) * sizeof(char *));
-	if (!s)
+	table = malloc((count(str) + 1) * sizeof(char *));
+	if (!table)
 		return (NULL);
-	s[count(str)] = NULL;
-	return (s);
+	table = fill(str, table);
+	if (!table)
+		free_table(table);
+	return (table);
 }
