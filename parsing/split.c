@@ -6,7 +6,7 @@
 /*   By: hasrar <hasrar@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/29 17:55:59 by hasrar            #+#    #+#             */
-/*   Updated: 2026/12/30 19:49:30 by hasrar           ###   ########.fr       */
+/*   Updated: 2026/12/30 22:34:59 by hasrar           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -93,15 +93,14 @@ char	**fill(char *str, char **table)
 char	**split(char *str)
 {
 	char	**table;
-	int		i;
-	int		j;
-	int		len;
 
 	table = malloc((count(str) + 1) * sizeof(char *));
 	if (!table)
 		return (NULL);
-	table = fill(str, table);
-	if (!table)
+	if (!fill(str, table))
+	{
 		free_table(table);
+		return (NULL);
+	}
 	return (table);
 }

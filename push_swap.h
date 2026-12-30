@@ -6,7 +6,7 @@
 /*   By: hasrar <hasrar@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/20 21:29:24 by hasrar            #+#    #+#             */
-/*   Updated: 2026/12/30 19:22:33 by hasrar           ###   ########.fr       */
+/*   Updated: 2026/12/30 22:09:35 by hasrar           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -42,7 +42,8 @@ int		fill_stack(char **arg, t_node **stack_a);
 	//	split
 int		count(char *str);
 char	*sub_str(char *str, int start, int lenght);
-int		str_len(char *str, int start);
+void	free_table(char **table);
+char	**fill(char *str, char **table);
 char	**split(char *str);
 
 //		MOVES
