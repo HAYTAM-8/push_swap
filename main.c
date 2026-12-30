@@ -6,25 +6,27 @@
 /*   By: hasrar <hasrar@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/20 21:42:48 by hasrar            #+#    #+#             */
-/*   Updated: 2026/12/30 22:11:02 by hasrar           ###   ########.fr       */
+/*   Updated: 2026/12/30 23:07:56 by hasrar           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
-#include <stdio.h>
 
 int	main(int argc, char **argv)
 {
-	int	i;
-	char	**s;
+	t_node	*a;
+	t_node	*b;
+	int		error;
 
 	(void)argc;
-	i = 0;
-	s = split(argv[1]);
-	while (s[i])
-	{
-		printf("[%s]\n", s[i]);
-		i++;
-	}
-	return (0);
+	a = NULL;
+	b = NULL;
+
+	error = parse_args(argv, &a);
+	if (error)
+		exit_error(&a);
+
+	print(a, b);
+	free_stack(&a);
+	free_stack(&b);
 }
