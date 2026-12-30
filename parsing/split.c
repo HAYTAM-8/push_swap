@@ -6,7 +6,7 @@
 /*   By: hasrar <hasrar@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/29 17:55:59 by hasrar            #+#    #+#             */
-/*   Updated: 2026/12/29 19:36:30 by hasrar           ###   ########.fr       */
+/*   Updated: 2026/12/30 17:30:08 by hasrar           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -28,6 +28,25 @@ int	count(char *str)
 		while (str[i] && str[i] != ' ')
 			i++;
 		count++;
+	}
+	return (count);
+}
+
+int	count_last(char *str)
+{
+	int	i;
+	int	count;
+
+	i = 0;
+	count = 0;
+	while (str[i])
+	{
+		if (str[i] != ' ')
+		{
+			if (!str[i + 1] || str[i + 1] == ' ')
+				count++;
+		}
+		i++;
 	}
 	return (count);
 }

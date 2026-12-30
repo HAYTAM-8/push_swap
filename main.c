@@ -6,7 +6,7 @@
 /*   By: hasrar <hasrar@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/20 21:42:48 by hasrar            #+#    #+#             */
-/*   Updated: 2026/12/29 19:36:55 by hasrar           ###   ########.fr       */
+/*   Updated: 2026/12/30 17:29:38 by hasrar           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,17 +16,19 @@ int	main(int argc, char **argv)
 {
 	t_node	*a;
 	t_node	*b;
-	int		error;
+	// int		error;
 
 	(void)argc;
 	a = NULL;
 	b = NULL;
 
-	error = fill_stack(argv, &a);
-	if (error)
-		exit_error(&a);
+	putnbr_fd(count_last(argv[1]), 2);
 
-	print(a, b);
-	free_stack(&a);
-	free_stack(&b);
+	// error = fill_stack(argv, &a);
+	// if (error)
+	// 	exit_error(&a);
+
+	// print(a, b);
+	// free_stack(&a);
+	// free_stack(&b);
 }
