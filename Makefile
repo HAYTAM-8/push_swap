@@ -4,7 +4,7 @@ CFLAGS = -Wall -Wextra -Werror
 
 SRCS = main.c print.c errors.c \
 	parsing/number.c parsing/parse.c parsing/split.c \
-	sorting/is_sorted.c \
+	sorting/is_sorted.c sorting/sort_three.c \
 	stack/stack.c \
 	moves/push.c moves/reverse.c moves/rotate.c  moves/swap.c 
 

@@ -6,7 +6,7 @@
 /*   By: hasrar <hasrar@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/20 21:29:24 by hasrar            #+#    #+#             */
-/*   Updated: 2026/12/31 21:38:07 by hasrar           ###   ########.fr       */
+/*   Updated: 2026/12/31 23:07:50 by hasrar           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -48,6 +48,8 @@ int		is_duplicate(int nb, t_node *stack, int *error);
 
 	//	is_sorted
 int		is_sorted(t_node *stack_a);
+	//	sort_three
+void	sort_three(t_node **stack_a);
 
 //---------------------------------------------------------------//
 
