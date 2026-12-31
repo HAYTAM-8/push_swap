@@ -6,7 +6,7 @@
 /*   By: hasrar <hasrar@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/20 21:29:24 by hasrar            #+#    #+#             */
-/*   Updated: 2026/12/31 21:10:45 by hasrar           ###   ########.fr       */
+/*   Updated: 2026/12/31 21:38:07 by hasrar           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,19 +22,9 @@ typedef struct s_node
 	struct s_node	*next;
 }					t_node;
 
-//		test
-void	print_text(char *str, int fd);
-void	print_number(long n, int fd);
-void	print_stacks(t_node *a, t_node *b);
-
-//		ERRORS
-void	exit_error(t_node **stack);
+//---------------------------------------------------------------//
 
 //		PARSING
-	//	numbers
-int		is_number(char *str);
-int		ft_atoi(char *str, int *error);
-int		is_duplicate(int nb, t_node *stack, int *error);
 
 	//	parse
 int		add_numbers(char **table, t_node **stack);
@@ -46,6 +36,28 @@ char	*copy_word(char *str, int start, int lenght);
 void	free_words(char **table);
 char	**fill_words(char *str, char **table);
 char	**split_words(char *str);
+
+	//	numbers
+int		is_number(char *str);
+int		ft_atoi(char *str, int *error);
+int		is_duplicate(int nb, t_node *stack, int *error);
+
+//---------------------------------------------------------------//
+
+//		SORTING
+
+	//	is_sorted
+int		is_sorted(t_node *stack_a);
+
+//---------------------------------------------------------------//
+
+//		STACK
+
+t_node	*create_node(int n);
+void	add_front(t_node **list, t_node *node);
+void	add_back(t_node **list, t_node *node);
+int		stack_size(t_node *list);
+void	free_stack(t_node **list);
 
 //		MOVES
 
@@ -68,11 +80,18 @@ void	rra(t_node **stack_a);
 void	rrb(t_node **stack_b);
 void	rrr(t_node **stack_a, t_node **stack_b);
 
-//		STACK.c
-t_node	*create_node(int n);
-void	add_front(t_node **list, t_node *node);
-void	add_back(t_node **list, t_node *node);
-int		stack_size(t_node *list);
-void	free_stack(t_node **list);
+//---------------------------------------------------------------//
+
+//		PRINT
+void	print_text(char *str, int fd);
+void	print_number(long n, int fd);
+void	print_stacks(t_node *a, t_node *b);
+
+//---------------------------------------------------------------//
+
+//		ERRORS
+void	exit_error(t_node **stack);
+
+//---------------------------------------------------------------//
 
 #endif

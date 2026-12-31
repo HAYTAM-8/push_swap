@@ -6,7 +6,7 @@
 /*   By: hasrar <hasrar@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/20 21:42:48 by hasrar            #+#    #+#             */
-/*   Updated: 2026/12/31 21:10:33 by hasrar           ###   ########.fr       */
+/*   Updated: 2026/12/31 21:56:54 by hasrar           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -26,8 +26,12 @@ int	main(int argc, char **argv)
 	error = read_args(argv, &a);
 	if (error)
 		exit_error(&a);
-
-	print_stacks(a, b);
+	if (is_sorted(a))
+	{
+		free_stack(&a);
+		free_stack(&b);
+		exit (0);
+	}
 	free_stack(&a);
 	free_stack(&b);
 }
