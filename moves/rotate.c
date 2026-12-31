@@ -6,7 +6,7 @@
 /*   By: hasrar <hasrar@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/25 21:35:56 by hasrar            #+#    #+#             */
-/*   Updated: 2026/12/27 13:43:10 by hasrar           ###   ########.fr       */
+/*   Updated: 2026/12/31 21:12:16 by hasrar           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -29,18 +29,18 @@ void	rotate(t_node **list)
 void	ra(t_node **stack_a)
 {
 	rotate(stack_a);
-	putstr_fd("ra\n", 1);
+	print_text("ra\n", 1);
 }
 
 void	rb(t_node **stack_b)
 {
 	rotate(stack_b);
-	putstr_fd("rb\n", 1);
+	print_text("rb\n", 1);
 }
 
 void	rr(t_node **stack_a, t_node **stack_b)
 {
 	rotate(stack_a);
 	rotate(stack_b);
-	putstr_fd("rr\n", 1);
+	print_text("rr\n", 1);
 }

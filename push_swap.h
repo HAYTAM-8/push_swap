@@ -6,7 +6,7 @@
 /*   By: hasrar <hasrar@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/20 21:29:24 by hasrar            #+#    #+#             */
-/*   Updated: 2026/12/30 23:35:07 by hasrar           ###   ########.fr       */
+/*   Updated: 2026/12/31 21:10:45 by hasrar           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,9 +23,9 @@ typedef struct s_node
 }					t_node;
 
 //		test
-void	print(t_node *a, t_node *b);
-void	putstr_fd(char *str, int fd);
-void	putnbr_fd(long n, int fd);
+void	print_text(char *str, int fd);
+void	print_number(long n, int fd);
+void	print_stacks(t_node *a, t_node *b);
 
 //		ERRORS
 void	exit_error(t_node **stack);
@@ -38,14 +38,14 @@ int		is_duplicate(int nb, t_node *stack, int *error);
 
 	//	parse
 int		add_numbers(char **table, t_node **stack);
-int		parse_args(char **arg, t_node **stack_a);
+int		read_args(char **arg, t_node **stack_a);
 
 	//	split
-int		count(char *str);
-char	*sub_str(char *str, int start, int lenght);
-void	free_table(char **table);
-char	**fill_table(char *str, char **table);
-char	**split(char *str);
+int		count_words(char *str);
+char	*copy_word(char *str, int start, int lenght);
+void	free_words(char **table);
+char	**fill_words(char *str, char **table);
+char	**split_words(char *str);
 
 //		MOVES
 

@@ -6,7 +6,7 @@
 /*   By: hasrar <hasrar@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/28 20:54:13 by hasrar            #+#    #+#             */
-/*   Updated: 2026/12/30 23:46:45 by hasrar           ###   ########.fr       */
+/*   Updated: 2026/12/31 21:12:56 by hasrar           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -40,7 +40,7 @@ int	add_numbers(char **table, t_node **stack)
 	return (error);
 }
 
-int	parse_args(char **arg, t_node **stack_a)
+int	read_args(char **arg, t_node **stack_a)
 {
 	int		i;
 	char	**table;
@@ -48,15 +48,15 @@ int	parse_args(char **arg, t_node **stack_a)
 	i = 1;
 	while (arg[i])
 	{
-		table = split(arg[i]);
+		table = split_words(arg[i]);
 		if (!table)
 			return (1);
 		if (!table[0] || add_numbers(table, stack_a))
 		{
-			free_table(table);
+			free_words(table);
 			return (1);
 		}
-		free_table(table);
+		free_words(table);
 		i++;
 	}
 	return (0);

@@ -6,13 +6,13 @@
 /*   By: hasrar <hasrar@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/29 17:55:59 by hasrar            #+#    #+#             */
-/*   Updated: 2026/12/30 23:35:03 by hasrar           ###   ########.fr       */
+/*   Updated: 2026/12/31 21:13:08 by hasrar           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "../push_swap.h"
 
-int	count(char *str)
+int	count_words(char *str)
 {
 	int	i;
 	int	count;
@@ -31,7 +31,7 @@ int	count(char *str)
 	return (count);
 }
 
-char	*sub_str(char *str, int start, int lenght)
+char	*copy_word(char *str, int start, int lenght)
 {
 	int		i;
 	char	*copy;
@@ -50,7 +50,7 @@ char	*sub_str(char *str, int start, int lenght)
 	return (copy);
 }
 
-void	free_table(char **table)
+void	free_words(char **table)
 {
 	int	i;
 
@@ -63,7 +63,7 @@ void	free_table(char **table)
 	free(table);
 }
 
-char	**fill_table(char *str, char **table)
+char	**fill_words(char *str, char **table)
 {
 	int	i;
 	int	j;
@@ -80,7 +80,7 @@ char	**fill_table(char *str, char **table)
 			start = i;
 			while (str[i] && str[i] != ' ')
 				i++;
-			table[j] = sub_str(str, start, i - start);
+			table[j] = copy_word(str, start, i - start);
 			if (!table[j])
 				return (NULL);
 			j++;
@@ -90,16 +90,16 @@ char	**fill_table(char *str, char **table)
 	return (table);
 }
 
-char	**split(char *str)
+char	**split_words(char *str)
 {
 	char	**table;
 
-	table = malloc((count(str) + 1) * sizeof(char *));
+	table = malloc((count_words(str) + 1) * sizeof(char *));
 	if (!table)
 		return (NULL);
-	if (!fill_table(str, table))
+	if (!fill_words(str, table))
 	{
-		free_table(table);
+		free_words(table);
 		return (NULL);
 	}
 	return (table);

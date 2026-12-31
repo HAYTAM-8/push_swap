@@ -6,7 +6,7 @@
 /*   By: hasrar <hasrar@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/24 20:31:02 by hasrar            #+#    #+#             */
-/*   Updated: 2026/12/27 13:46:47 by hasrar           ###   ########.fr       */
+/*   Updated: 2026/12/31 21:12:24 by hasrar           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -27,18 +27,18 @@ static void	swap(t_node **list)
 void	sa(t_node **stack_a)
 {
 	swap(stack_a);
-	putstr_fd("sa\n", 1);
+	print_text("sa\n", 1);
 }
 
 void	sb(t_node **stack_b)
 {
 	swap(stack_b);
-	putstr_fd("sb\n", 1);
+	print_text("sb\n", 1);
 }
 
 void	ss(t_node **stack_a, t_node **stack_b)
 {
 	swap(stack_a);
 	swap(stack_b);
-	putstr_fd("ss\n", 1);
+	print_text("ss\n", 1);
 }
